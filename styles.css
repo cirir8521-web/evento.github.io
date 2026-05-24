@@ -1,0 +1,775 @@
+/* ================= GENERAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(8px);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width:100%;
+    height:100vh;
+
+    background-image:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=80');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.contenido{
+    text-align:center;
+    padding:20px;
+}
+
+.contenido h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.contenido p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+/* ================= BOTON ================= */
+
+.btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+
+    background:gold;
+    color:black;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:orange;
+}
+
+/* ================= INFO ================= */
+
+.info{
+    padding:100px 30px;
+    text-align:center;
+}
+
+.info h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.info p{
+    max-width:900px;
+    margin:auto;
+
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* ================= SERVICIOS ================= */
+
+.servicios{
+
+    width:100%;
+    padding:100px 40px;
+
+    background:#000;
+}
+
+.titulo-section{
+
+    text-align:center;
+    font-size:60px;
+    margin-bottom:60px;
+
+    color:white;
+}
+
+/* CONTENEDOR */
+
+.contenedor-cards{
+
+    max-width:1300px;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+/* TARJETAS */
+
+.card{
+
+    width:350px;
+    background:#111;
+
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(255,255,255,0.1);
+
+    transition:0.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.contenido-card{
+
+    padding:25px;
+    text-align:center;
+}
+
+.contenido-card h3{
+
+    font-size:35px;
+    margin-bottom:15px;
+
+    color:white;
+}
+
+.contenido-card p{
+
+    color:#ccc;
+    font-size:18px;
+
+    margin-bottom:25px;
+}
+
+.contenido-card button{
+
+    padding:14px 28px;
+
+    border:none;
+    border-radius:10px;
+
+    background:gold;
+    color:black;
+
+    font-size:17px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contenido-card button:hover{
+
+    background:white;
+
+}
+
+/* ================= GALERIA ================= */
+
+.galeria{
+
+    width:100%;
+    padding:100px 40px;
+
+    background:#0a0a0a;
+}
+
+.galeria h2{
+
+    text-align:center;
+    font-size:55px;
+
+    margin-bottom:60px;
+
+    color:white;
+}
+
+.imagenes{
+
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.imagenes img{
+
+    width:100%;
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:0.4s;
+}
+
+.imagenes img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .titulo-section,
+    .galeria h2{
+
+        font-size:40px;
+
+    }
+
+    .contenedor-cards{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    .card{
+
+        width:100%;
+        max-width:350px;
+
+    }
+
+}
+
+
+/* CONTENEDOR */
+.contenedor-cards{
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+/* TARJETAS */
+.card{
+    width:340px;
+    background:#111;
+
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(255,255,255,0.1);
+
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+.card img:hover{
+    transform:scale(1.1);
+}
+
+.contenido-card{
+    padding:25px;
+    text-align:center;
+}
+
+.contenido-card h3{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.contenido-card p{
+    font-size:17px;
+    margin-bottom:20px;
+    color:#ddd;
+}
+
+.contenido-card button{
+    padding:12px 25px;
+
+    border:none;
+    border-radius:10px;
+
+    background:gold;
+    color:black;
+
+    font-weight:bold;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contenido-card button:hover{
+    background:white;
+}
+
+/* ================= GALERIA ================= */
+
+.galeria{
+    padding:100px 20px;
+}
+
+.galeria h2{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.imagenes{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.imagenes img{
+    width:100%;
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:0.5s;
+}
+
+.imagenes img:hover{
+    transform:scale(1.05);
+}
+
+/* ================= CONTACTO ================= */
+
+.contacto{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.contacto h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.contacto p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn-contacto{
+    padding:15px 35px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#25d366;
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+/* ================= WHATSAPP GRANDE ================= */
+
+.whatsapp{
+
+    position: fixed;
+
+    width: 80px;
+    height: 80px;
+
+    bottom: 30px;
+    right: 30px;
+
+    background: #25d366;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 45px;
+
+    text-decoration: none;
+
+    z-index: 9999;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+
+    transition: 0.4s;
+}
+
+.whatsapp:hover{
+
+    transform: scale(1.1);
+
+    background: #1ebe5d;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .contenido h1{
+        font-size:42px;
+    }
+
+    .contenido p{
+        font-size:18px;
+    }
+
+    .info h2,
+    .titulo-section,
+    .galeria h2{
+        font-size:38px;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .whatsapp{
+        width:75px;
+        height:75px;
+        font-size:38px;
+    }
+
+}
+/* ================= SERVICIOS ================= */
+
+.servicios{
+
+    width:100%;
+    padding:100px 40px;
+
+    background:#000;
+}
+
+/* TITULO */
+
+.titulo-servicios{
+
+    text-align:center;
+    font-size:55px;
+    color:white;
+
+    margin-bottom:60px;
+}
+
+/* CONTENEDOR */
+
+.contenedor-servicios{
+
+    max-width:1300px;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+
+.card{
+
+    width:350px;
+
+    background:#111;
+
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0px 5px 20px rgba(255,255,255,0.1);
+
+    transition:0.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* IMAGEN */
+
+.card img{
+
+    width:100%;
+    height:250px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+.card img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* CONTENIDO */
+
+.contenido-card{
+
+    padding:25px;
+    text-align:center;
+}
+
+.contenido-card h3{
+
+    color:white;
+    font-size:32px;
+
+    margin-bottom:15px;
+}
+
+.contenido-card p{
+
+    color:#ccc;
+    font-size:17px;
+
+    margin-bottom:25px;
+}
+
+/* BOTON */
+
+.contenido-card button{
+
+    padding:14px 28px;
+
+    border:none;
+    border-radius:10px;
+
+    background:gold;
+    color:black;
+
+    font-size:17px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contenido-card button:hover{
+
+    background:white;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .titulo-servicios{
+
+        font-size:40px;
+
+    }
+
+    .contenedor-servicios{
+
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+
+        width:100%;
+        max-width:350px;
+    }
+
+}
+/* ================= GALERIA ================= */
+
+.galeria{
+
+    padding:100px 40px;
+    background:#000;
+
+}
+
+.galeria h2{
+
+    text-align:center;
+    font-size:50px;
+    color:white;
+
+    margin-bottom:50px;
+}
+
+/* IMAGENES */
+
+.imagenes{
+
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.imagenes img{
+
+    width:100%;
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:0.5s;
+}
+
+/* EFECTO */
+
+.imagenes img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* CLASE JAVASCRIPT */
+
+.zoom{
+
+    transform:scale(1.15) !important;
+
+    border:4px solid gold;
+
+}
